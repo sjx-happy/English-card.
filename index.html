@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语单词记忆系统 - GitHub Pages</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(20px);
+            max-width: 600px;
+        }
+        h1 {
+            color: #667eea;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        p {
+            color: #495057;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            margin: 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.6);
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .feature {
+            background: rgba(102, 126, 234, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 3px solid #667eea;
+        }
+        .feature h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        .feature p {
+            font-size: 14px;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📚 英语单词记忆系统</h1>
+        <p>现代化的英语单词学习工具，支持在线翻译、PDF生成和智能记忆管理。</p>
+        
+        <div class="features">
+            <div class="feature">
+                <h3>📝 手动录入</h3>
+                <p>输入单词自动查询音标和词义</p>
+            </div>
+            <div class="feature">
+                <h3>📷 AI识图</h3>
+                <p>上传图片自动识别英文单词</p>
+            </div>
+            <div class="feature">
+                <h3>🌐 在线翻译</h3>
+                <p>获取准确的中文词义</p>
+            </div>
+            <div class="feature">
+                <h3>📄 PDF生成</h3>
+                <p>一键生成打印版单词表</p>
+            </div>
+            <div class="feature">
+                <h3>📚 词库管理</h3>
+                <p>5天周期复习，乱序回顾</p>
+            </div>
+            <div class="feature">
+                <h3>📊 Excel导出</h3>
+                <p>支持多格式数据导出</p>
+            </div>
+        </div>
+        
+        <a href="simple.html" class="btn">🚀 开始使用</a>
+        <a href="词库管理版.html" class="btn">📚 词库管理版</a>
+        <a href="美化展示.html" class="btn">🎨 查看美化效果</a>
+        
+        <p style="margin-top: 30px; font-size: 14px; color: #666;">
+            💡 提示：需要网络连接才能使用在线翻译功能
+        </p>
+    </div>
+</body>
+</html>
+
